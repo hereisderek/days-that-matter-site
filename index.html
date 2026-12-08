@@ -6,6 +6,8 @@
 <title>Days That Matter: countdowns and milestones for the days that matter</title>
 <meta name="description" content="Days That Matter is a countdown and milestone app for anniversaries, trips, deadlines and birthdays. Your events stay on your device unless you sign in. In development, Android first.">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#E7DFFB">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#38326E">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://daysthatmatter.hereisderek.com/">
 <meta property="og:title" content="Days That Matter">
@@ -17,7 +19,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="#top"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="currentColor"/><path d="M8 9.5h10v9a1.5 1.5 0 0 1-1.500 1.500h-7A1.500 1.500 0 0 1 8 18.500zM8 12.500v6h10v-6z" fill="var(--bg)" fill-rule="evenodd"/><path d="M10 7h1.500v3H10zM14.500 7H16v3h-1.500z" fill="var(--bg)"/></svg><span>Days That Matter</span></a>
+  <a class="brand" href="#top"><span class="mark"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 26 26"><path d="M5 8.5h16a1.5 1.5 0 0 1 1.5 1.5v11a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 21V10A1.5 1.5 0 0 1 5 8.5zm0 4.500V21h16v-8z" fill="#fff" fill-rule="evenodd"/><path d="M7.500 3.500H10v6H7.500zM16 3.500h2.500v6H16z" fill="#fff"/></svg></span><span>Days That Matter</span></a>
   <nav aria-label="Page">
     <a href="#features">Features</a>
     <a href="#coming">Coming</a>
@@ -34,15 +36,15 @@
     <p class="stores-none">Not in the app stores yet. Store links appear here when the app is published.</p>
   </div>
   <div class="hero-shots" aria-label="Screenshots of the app">
-    <figure class="phone p1"><img src="img/app-home.webp" width="540" height="1070" alt="Home screen: a pinned card for a trip showing 37 days left, filter chips for All, Upcoming, Since and Birthdays, and a second card counting 1,983 days together."></figure>
-    <figure class="phone p2"><img src="img/app-day.webp" width="540" height="1070" alt="Event page for the trip: 37 days left in large type, a unit switch (Auto, Days, Weeks, Hours, Y-M-D) and buttons for Customize, Share and Memo." loading="lazy"></figure>
+    <figure class="phone p1"><img src="img/app-home.webp" width="540" height="1044" alt="Home screen: a pinned card for a trip showing 37 days left, filter chips for All, Upcoming, Since and Birthdays, and a second card counting 1,983 days together."></figure>
+    <figure class="phone p2"><img src="img/app-day.webp" width="540" height="1044" alt="Event page for the trip: 37 days left in large type, a unit switch (Auto, Days, Weeks, Hours, Y-M-D) and buttons for Customize, Share and Memo." loading="lazy"></figure>
   </div>
 </section>
 <p class="note shot-note">Screenshots are from a development build (October 2026) with sample events. The final app will look different in places.</p>
 
-<section class="band" id="who" aria-labelledby="who-h">
+<section class="band who" id="who" aria-labelledby="who-h">
   <h2 id="who-h">Who it is for</h2>
-  <p class="big">People who keep a date in mind: the trip in 37 days, the anniversary that turns five, the launch in 35 workdays, the day you stopped or started something. If you want one number per date, shown the way you like, this is for you.</p>
+  <p class="big">People who keep a date in mind: the trip in <span class="n">37 days</span>, the anniversary that turns <span class="n">five</span>, the launch in <span class="n">35 workdays</span>, the day you stopped or started something. If you want one number per date, shown the way you like, this is for you.</p>
 </section>
 
 <section id="features" aria-labelledby="f-h">
@@ -82,8 +84,8 @@
     </li>
   </ol>
   <div class="gallery">
-    <figure class="phone"><img src="img/app-style.webp" width="540" height="1070" alt="Edit event screen on the Style tab: four card styles named Glass, Clean, Outline and Poster, and a size choice of Small, Medium or Large." loading="lazy"><figcaption>Card styles and sizes</figcaption></figure>
-    <figure class="phone"><img src="img/app-memo.webp" width="540" height="1070" alt="Memos card on an event with two notes, marked 'only you', and a field to write another." loading="lazy"><figcaption>Private memos</figcaption></figure>
+    <figure class="phone"><img src="img/app-style.webp" width="540" height="1044" alt="Edit event screen on the Style tab: four card styles named Glass, Clean, Outline and Poster, and a size choice of Small, Medium or Large." loading="lazy"><figcaption>Card styles and sizes</figcaption></figure>
+    <figure class="phone"><img src="img/app-memo.webp" width="540" height="1044" alt="Memos card on an event with two notes, marked 'only you', and a field to write another." loading="lazy"><figcaption>Private memos</figcaption></figure>
   </div>
 </section>
 
@@ -111,7 +113,7 @@
       <p class="big">Without an account, your events, notes and memos stay on your device. We have no copy.</p>
       <ul class="plain">
         <li>No analytics, no third-party trackers and no ads in the app.</li>
-        <li>In that mode the app makes one kind of request to us: it fetches public settings, with no account and no identifier. Like any internet request, the server sees an IP address while it answers. Your events and memos are not part of it.</li>
+        <li>In that mode the app makes only public requests to us, with no account and no identifier: it fetches public settings, and it fetches the list of card fonts once each time it starts and downloads font files when a card needs one. Like any internet request, the server sees an IP address while it answers. Your events and memos are not part of these requests.</li>
         <li>When accounts arrive, you will be able to download your data and delete your account in the app. Notes and memos stay visible only to you.</li>
         <li>If you delete the app without an account, local data cannot be restored. Use the export file to keep a copy.</li>
       </ul>
@@ -125,7 +127,7 @@
   </div>
 </section>
 
-<section class="band" id="contact" aria-labelledby="ct-h">
+<section class="band contact" id="contact" aria-labelledby="ct-h">
   <h2 id="ct-h">Contact</h2>
   <p class="big">Questions, feedback or a data request: <span class="placeholder">[[OWNER: contact email]]</span></p>
 </section>
