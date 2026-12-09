@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Days That Matter: countdowns and milestones for the days that matter</title>
 <meta name="description" content="Days That Matter is a countdown and milestone app for anniversaries, trips, deadlines and birthdays. Your events stay on your device unless you sign in. In development, Android first.">
@@ -15,6 +16,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="mock.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,12 +37,46 @@
     <p class="lede">Count up from the days behind you. Count down to the ones ahead. Days That Matter keeps anniversaries, trips, birthdays and deadlines in one calm place, with the number front and centre.</p>
     <p class="stores-none">Not in the app stores yet. Store links appear here when the app is published.</p>
   </div>
-  <div class="hero-shots" aria-label="Screenshots of the app">
-    <figure class="phone p1"><img src="img/app-home.webp" width="540" height="1044" alt="Home screen: a pinned card for a trip showing 37 days left, filter chips for All, Upcoming, Since and Birthdays, and a second card counting 1,983 days together."></figure>
-    <figure class="phone p2"><img src="img/app-day.webp" width="540" height="1044" alt="Event page for the trip: 37 days left in large type, a unit switch (Auto, Days, Weeks, Hours, Y-M-D) and buttons for Customize, Share and Memo." loading="lazy"></figure>
+  <div class="hero-shots" role="group" aria-label="Animated sample screens of the app">
+    <div class="bz p1" role="img" aria-label="Home screen with sample events, animated: a carousel of pinned cards moves between a trip with 37 days left and a card counting 1,983 days together, and the seconds tick on the list entry below.">
+      <div class="dev-wrap"><div class="dev hm" aria-hidden="true">
+        <div class="hm-top"><span class="hm-date">Saturday, October 24</span><span class="rbs"><span class="rb"><svg><use href="#i-search"/></svg></span><span class="rb"><svg><use href="#i-user"/></svg></span></span></div>
+        <div class="hm-greet">Good evening, Tester</div>
+        <div class="car"><div class="car-track">
+          <div class="pc pc-trip">
+            <span class="pc-chip"><svg><use href="#i-pin"/></svg>Pinned</span><span class="pc-ico"><svg><use href="#i-mtn"/></svg></span>
+            <span class="pc-badge"><svg><use href="#i-note"/></svg>2</span>
+            <span class="pc-main"><span class="pc-t">Norway trip</span><span class="pc-d">Tue, Dec 1</span><span class="pc-n">37</span><span class="pc-u">days left</span></span>
+          </div>
+          <div class="pc pc-tog">
+            <span class="pc-chip"><svg><use href="#i-pin"/></svg>Pinned</span><span class="pc-ico"><svg><use href="#i-heart"/></svg></span>
+            <span class="pc-badge"><svg><use href="#i-note"/></svg>3</span>
+            <span class="pc-main"><span class="pc-t">Together</span><span class="pc-d">Since May 20, 2021</span><span class="pc-n">1,983</span><span class="pc-u">days since</span></span>
+          </div>
+        </div></div>
+        <div class="dots"><span class="dd dd1"></span><span class="dd dd2"></span><span class="dd"></span></div>
+        <div class="hm-chips"><span class="on">All</span><span>Upcoming</span><span>Since</span><span>Birthdays</span><span>Anniversaries</span></div>
+        <div class="hm-pin"><span>Pinned <em>3</em></span><span class="rbs"><span class="rb"><svg><use href="#i-grid"/></svg></span><span class="rb"><svg><use href="#i-sort"/></svg></span></span></div>
+        <div class="lr lr-trip"><span class="lr-ico"><svg><use href="#i-mtn"/></svg></span><span class="lr-txt"><span class="lr-t">Norway trip</span><span class="lr-s">Pinned &middot; Tue, Dec 1</span></span><span class="lr-num"><span class="lr-n">37</span><span class="lr-u">days left</span></span><span class="pc-badge"><svg><use href="#i-note"/></svg>2</span></div>
+        <div class="lr lr-tog"><span class="lr-ico pink"><svg><use href="#i-heart"/></svg></span><span class="lr-txt"><span class="lr-t serif">Together</span><span class="lr-s">Pinned &middot; Since May 20, 2021</span><span class="lr-s tk" data-dir="up" data-d="1983" data-h="22" data-m="17" data-s="23">1,983d 22h 17m 23s</span></span><span class="lr-num"><span class="lr-n serif">1,983</span><span class="lr-u">days since</span></span><span class="pc-badge"><svg><use href="#i-note"/></svg>3</span></div>
+        <span class="fab"><svg><use href="#i-plus"/></svg></span>
+      </div></div>
+    </div>
+    <div class="bz p2" role="img" aria-label="Event page for the trip, animated: 37 days left in large type, the unit switch moving through Auto, Days, Weeks, Hours and Y-M-D with the number changing to match, and the day, hour, minute and second count ticking down.">
+      <div class="dev-wrap"><div class="dev dy" aria-hidden="true">
+        <div class="dy-top"><span class="rb g"><svg><use href="#i-back"/></svg></span><span class="rbs"><span class="rb g"><svg><use href="#i-share"/></svg></span><span class="rb g"><svg><use href="#i-more"/></svg></span></span></div>
+        <span class="dy-chip"><svg><use href="#i-plane"/></svg>Travel</span>
+        <span class="dy-ico"><svg><use href="#i-mtn"/></svg></span>
+        <span class="dy-t">Norway trip</span>
+        <span class="dy-d">Tuesday, December 1, 2026 &middot; 9:30 AM Oslo time<br>(9:30 PM here)</span>
+        <div class="dy-num"><span class="un u1"><span class="un-n">37</span><span class="un-l">days left</span></span><span class="un u2"><span class="un-n">37</span><span class="un-l">days left</span></span><span class="un u3 long"><span class="un-n">5w 2d</span><span class="un-l">to go</span></span><span class="un u4"><span class="un-n">910</span><span class="un-l">hours left</span></span><span class="un u5 long"><span class="un-n">1m 7d</span><span class="un-l">to go</span></span></div>
+        <span class="dy-tick tk" data-dir="down" data-d="37" data-h="22" data-m="12" data-s="19">37d 22h 12m 19s</span>
+        <div class="seg"><span class="sg sg1">Auto</span><span class="sg sg2">Days</span><span class="sg sg3">Weeks</span><span class="sg sg4">Hours</span><span class="sg sg5">Y&middot;M&middot;D</span><span class="sg sg6">Workdays</span></div>
+        <div class="sheet"><span class="grab"></span><span class="acts"><span class="act"><svg><use href="#i-palette"/></svg>Customize</span><span class="act"><svg><use href="#i-share"/></svg>Share</span><span class="act"><svg><use href="#i-note"/></svg>Memo</span></span></div>
+      </div></div>
+    </div>
   </div>
 </section>
-<p class="note shot-note">Screenshots are from a development build (October 2026) with sample events. The final app will look different in places.</p>
 
 <section class="band who" id="who" aria-labelledby="who-h">
   <h2 id="who-h">Who it is for</h2>
@@ -83,9 +119,50 @@
       <p>English, Simplified and Traditional Chinese, Spanish, Japanese and Korean. The non-English translations are machine drafts and are still being reviewed.</p>
     </li>
   </ol>
-  <div class="gallery">
-    <figure class="phone"><img src="img/app-style.webp" width="540" height="1044" alt="Edit event screen on the Style tab: four card styles named Glass, Clean, Outline and Poster, and a size choice of Small, Medium or Large." loading="lazy"><figcaption>Card styles and sizes</figcaption></figure>
-    <figure class="phone"><img src="img/app-memo.webp" width="540" height="1044" alt="Memos card on an event with two notes, marked 'only you', and a field to write another." loading="lazy"><figcaption>Private memos</figcaption></figure>
+  <div class="panels">
+    <article class="panel panel-a">
+      <div class="panel-text"><h3>Make each card yours.</h3><p>Glass, clean, outline or poster, in three sizes.</p></div>
+      <div class="bz" role="img" aria-label="Edit event screen on the Style tab, animated: the card style moves through Glass, Clean, Outline and Poster, the preview card changes with it and the Save button turns solid.">
+        <div class="dev-wrap"><div class="dev sty" aria-hidden="true">
+          <div class="sty-bar"><span>Cancel</span><span class="sty-h">Edit event</span><span class="sty-save">Save</span></div>
+          <div class="sty-pre"><span class="pv v1 glass"><span class="pv-ico"><svg><use href="#i-mtn"/></svg></span><span class="pv-txt"><span class="pv-t">Norway trip</span><span class="pv-s">Pinned &middot; Tue, Dec 1</span></span><span class="pv-num"><span class="pv-n">37</span><span class="pv-u">days left</span></span></span><span class="pv v2 clean"><span class="pv-ico"><svg><use href="#i-mtn"/></svg></span><span class="pv-txt"><span class="pv-t">Norway trip</span><span class="pv-s">Pinned &middot; Tue, Dec 1</span></span><span class="pv-num"><span class="pv-n">37</span><span class="pv-u">days left</span></span></span><span class="pv v3 outline"><span class="pv-ico"><svg><use href="#i-mtn"/></svg></span><span class="pv-txt"><span class="pv-t">Norway trip</span><span class="pv-s">Pinned &middot; Tue, Dec 1</span></span><span class="pv-num"><span class="pv-n">37</span><span class="pv-u">days left</span></span></span><span class="pv v4 poster"><span class="pv-ico"><svg><use href="#i-mtn"/></svg></span><span class="pv-txt"><span class="pv-t">Norway trip</span><span class="pv-s">Pinned &middot; Tue, Dec 1</span></span><span class="pv-num"><span class="pv-n">37</span><span class="pv-u">days left</span></span></span></div>
+          <div class="tabs"><span>Details</span><span>Background</span><span class="on">Style</span></div>
+          <span class="sty-lab abs">Card style</span>
+          <div class="st-grid"><span class="st st1"><span class="mc glass"><span class="mc-ico"><svg><use href="#i-mtn"/></svg></span><span class="mc-t">N&hellip;</span><span class="mc-n">37</span></span><span class="st-n">Glass</span><span class="st-s">Frosted chips</span></span><span class="st st2"><span class="mc clean"><span class="mc-ico"><svg><use href="#i-mtn"/></svg></span><span class="mc-t">N&hellip;</span><span class="mc-n">37</span></span><span class="st-n">Clean</span><span class="st-s">Flat, no effects</span></span><span class="st st3"><span class="mc outline"><span class="mc-ico"><svg><use href="#i-mtn"/></svg></span><span class="mc-t">N&hellip;</span><span class="mc-n">37</span></span><span class="st-n">Outline</span><span class="st-s">Light card, colored edge</span></span><span class="st st4"><span class="mc poster"><span class="mc-ico"><svg><use href="#i-mtn"/></svg></span><span class="mc-t">N&hellip;</span><span class="mc-n">37</span></span><span class="st-n">Poster</span><span class="st-s">Oversized number</span></span></div>
+          <div class="sty-row"><span class="sty-lab">Size in the list</span><span class="sty-hint">Home list and grid</span></div>
+          <div class="sz"><span>Small</span><span class="on">Medium</span><span>Large</span></div>
+          <span class="sty-note">Small fits more events on a screen. Large adds the live countdown and takes the full width in the grid.</span>
+        </div></div>
+      </div>
+    </article>
+    <article class="panel panel-b">
+      <div class="panel-text"><h3>Notes only you can see.</h3><p>Short memos on an event, private to you.</p></div>
+      <div class="bz" role="img" aria-label="Memos card on an event, animated: a memo is typed and sent, it joins the list and the count goes from 2 to 3. Memos are marked 'only you'.">
+        <div class="dev-wrap"><div class="dev mem" aria-hidden="true">
+          <div class="mem-bar"><span class="rb g"><svg><use href="#i-back"/></svg></span><span class="mem-ico"><svg><use href="#i-mtn"/></svg></span><span class="mem-t">Norway trip</span><span class="rbs"><span class="rb g"><svg><use href="#i-share"/></svg></span><span class="rb g"><svg><use href="#i-more"/></svg></span></span></div>
+          <div class="cutcard">Added Oct 24, 2026 &middot; 37 days to go</div>
+          <div class="mem-body">
+            <div class="card memos">
+              <div class="card-h"><span class="card-t">Memos</span><span class="cnt"><span class="c2">2 &middot; only you</span><span class="c3">3 &middot; only you</span></span></div>
+              <div class="mm"><span class="av">T</span><span class="mm-b"><span class="mm-h"><b>Tester</b> Oct 24, 2026</span><span class="mm-x">Booked the Bergen line for the morning train.</span></span></div>
+              <div class="mm"><span class="av">T</span><span class="mm-b"><span class="mm-h"><b>Tester</b> Oct 24, 2026</span><span class="mm-x">Passport renewed, expires 2036.</span></span></div>
+              <div class="mm3"><div class="mm3-in"><div class="mm"><span class="av">T</span><span class="mm-b"><span class="mm-h"><b>Tester</b> Oct 24, 2026</span><span class="mm-x">Packed the warm jacket.</span></span></div></div></div>
+              <div class="inp"><span class="ph">Write a memory or a note</span><span class="typed">Packed the warm jacket.</span><span class="send"><svg><use href="#i-send"/></svg></span></div>
+            </div>
+            <div class="card det">
+              <div class="card-h"><span class="card-t">Details</span></div>
+              <div class="kv"><span>Date</span><span>Tuesday, December 1, 2026</span></div>
+              <div class="kv"><span>Time</span><span>9:30 AM</span></div>
+              <div class="kv"><span>Time zone</span><span>Fixed &middot; Oslo</span></div>
+              <div class="kv"><span>Repeats</span><span>Never</span></div>
+              <div class="kv"><span>Count in</span><span>Auto</span></div>
+              <div class="kv"><span>Reminders</span><span>None</span></div>
+              <div class="kv"><span>Pinned</span><span>Yes</span></div>
+            </div>
+          </div>
+        </div></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -135,7 +212,26 @@
 
 <footer>
   <p>Days That Matter &middot; daysthatmatter.hereisderek.com</p>
-  <p class="note">This page is static. It sets no cookies, runs no scripts, loads nothing from other sites and has no analytics.</p>
+  <p class="note">The phones on this page are drawn for it from a development build (October 2026), with sample events. The final app will look different in places.</p>
+  <p class="note">This page sets no cookies, loads nothing from other sites and has no analytics. It runs one small script, served from this site, that only updates the numbers in the sample phones; it makes no requests at all.</p>
 </footer>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.5"/><path d="M5 20c1-4 4-5.5 7-5.5s6 1.5 7 5.5"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M8.2 10.9l7.6-3.8M8.2 13.1l7.6 3.8"/></symbol>
+<symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="1.7" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none"/><circle cx="12" cy="18.5" r="1.7" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-mtn" viewBox="0 0 24 24"><path d="M3 19l6.5-11 4 6.5 2-3 5.5 7.5z"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 13.5L3 11l18-7-7 17-3.5-7.5z"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="2.5"/><path d="M8.5 9h7M8.5 13h4"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.4A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M9 4h6l-1 5 3 3v1.5H7V12l3-3zM12 13.5V21"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4.5" y="4.5" width="6" height="6" rx="1.5"/><rect x="13.5" y="4.5" width="6" height="6" rx="1.5"/><rect x="4.5" y="13.5" width="6" height="6" rx="1.5"/><rect x="13.5" y="13.5" width="6" height="6" rx="1.5"/></symbol>
+<symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 5v14M5 16l3 3 3-3M16 19V5M13 8l3-3 3 3"/></symbol>
+<symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.3 0 1.9-.9 1.5-2-.4-1.2.4-2.2 1.7-2.2H18a2.8 2.8 0 0 0 2.8-2.8C20.8 7.3 17 3.5 12 3.5z"/><circle cx="7.8" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="10.5" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="8" r="1" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>
+<script src="demo.js" defer></script>
 </body>
 </html>
