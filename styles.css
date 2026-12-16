@@ -131,3 +131,15 @@ footer p{margin:.2rem 0}
   h1 em{-webkit-text-fill-color:currentColor;background:none}
   .mark{forced-color-adjust:none}
 }
+
+/* policy pages: one readable column, tables that scroll instead of squeezing */
+main.doc{width:min(46rem,100% - 2.5rem);margin-inline:auto;padding-bottom:2rem}
+main.doc h1{max-width:none;font-size:clamp(2.2rem,6vw,3.2rem);margin:1.5rem 0 1rem}
+main.doc h2{font-size:1.6rem;margin:2.5rem 0 .8rem}
+main.doc h2::before{width:2.4rem;height:.26rem;margin-bottom:.7rem}
+main.doc table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.97rem}
+main.doc th,main.doc td{text-align:left;vertical-align:top;padding:.6rem .7rem;border-bottom:1px solid var(--line)}
+main.doc thead th{font-weight:650;color:var(--ink2)}
+main.doc tbody th{font-weight:600;width:30%}
+main.doc code{font-size:.92em;overflow-wrap:anywhere}
+@media (max-width:40rem){main.doc table,main.doc tbody,main.doc tr,main.doc td,main.doc th{display:block;width:auto}main.doc thead{display:none}main.doc tr{border-bottom:1px solid var(--line);padding:.5rem 0}main.doc td,main.doc th{border:0;padding:.15rem 0}main.doc tbody th{width:auto}}
